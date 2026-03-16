@@ -1,0 +1,89 @@
+/*remove margens padrão do navegador*/
+@import url('https://fontes.googleapis.comcss2?familly=Poppins:wght@300;400;500;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-familly: 'poppins', sans-serif;
+}
+/* fundo agora com um tom ROSA CLARO para parecer app de musica */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ff98d8fb;
+}
+
+.container .card{
+    position:relative;
+    width: 320px;
+    height:440px;
+    /*sombras ajustadas para o brilho sutil azulado*/
+     box-shadow: inset:5px 5px 5px rgba(24, 1, 44, 0.489),inset-5px-5px 15px rgba(157, 49, 49, 0.5), 5px 5px 15px rgba(60, 54, 54, 0.5);
+    border-radius:15px;
+    margin: 30px;
+}
+.container .card .box{
+position:absolute;
+top:absolute;
+top:20px;
+left: 20px;
+right: 20px;
+bottom: 20px;
+background#15171f;/*Fundo interno um pouco mais claro que o body*/
+border: 1px solid #97066c;
+border-radius: 15px;
+display: flax;
+justify-content:center;
+align-items:center;
+transition:0.5s;
+max: width 1200px;
+
+
+}
+.conteiner .card:hover .box{
+    transform: translateY(-50px);
+    background:linear-gradient(45deg,#ef0ff7,#f57cdb);
+    box-shadow:0 15px 35px rgba(130, 186, 238, 0.4)
+}
+ .container .card .box .content{
+    padding: 20px;
+    text-align: center;
+ }
+
+ .container .card .box .content {
+    font-size: 4em;
+    color: #c969a4fb;
+    */
+    margin-bottom: 10px;
+    transition: 0.5s;
+ }
+
+ .container .card:hover .box .content .icon {
+    color: #f57cdb;
+    transform: scale(1.1);
+ }
+
+ .conteiner .card .box .content h2 {
+  top: -10px;
+    right: 30px;
+    font-size: 8em;
+    color: rgba#c969a4fb;
+    pointer-events: none;
+ }
+
+ .container .card .box .content h3 {
+    font-size: 1.8em
+  color: #fff;
+  margin-bottom: 10px
+ }
+
+ .container .card .box .content p {
+    font-size: 0.9em;
+    font-weight: 300;
+    color: aquamarine;
+    line-height: 1.6;
+    transition: 0.5s;
+ }
